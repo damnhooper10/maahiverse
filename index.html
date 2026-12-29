@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b1725">
+  <title>A little birthday surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="birthday-title">
+      <p class="eyebrow">A little surprise, made just for you</p>
+      <h1 id="birthday-title">Happy Birthday,<span id="person-name">Maahi!</span></h1>
+      <p class="intro">There’s a little something waiting for you. Tap the gift to open your birthday surprise.</p>
+
+      <div class="surprise">
+        <button class="gift-button" id="gift-button" type="button" aria-label="Open your birthday gift">
+          <span class="gift-emoji" aria-hidden="true">🎁</span>
+          <span class="tap-hint" aria-hidden="true">tap to open</span>
+        </button>
+        <div class="video-panel" id="video-panel" hidden>
+          <div class="video-frame" id="video-frame">
+            <video id="birthday-video" playsinline preload="metadata" aria-label="Your birthday video"></video>
+            <div class="player-controls" aria-label="Video controls">
+              <div class="player-timeline">
+                <span class="player-time" id="current-time">0:00</span>
+                <input class="player-range seek-range" id="seek-bar" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek video">
+                <span class="player-time" id="video-duration">0:00</span>
+              </div>
+              <div class="player-buttons">
+                <button class="player-button" id="play-pause-button" type="button" aria-label="Play video" data-playing="false">
+                  <svg class="player-icon play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+                  <svg class="player-icon pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM15 5h4v14h-4z"></path></svg>
+                </button>
+                <button class="player-button" id="mute-button" type="button" aria-label="Mute video" data-muted="false">
+                  <svg class="player-icon volume-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.31a3.5 3.5 0 0 0 2-3.15zM14.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"></path></svg>
+                  <svg class="player-icon muted-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.59 3 2.7 2.7-1.42 1.42-2.7-2.7-2.7 2.7-1.42-1.42 2.7-2.7-2.7-2.7 1.42-1.42 2.7 2.7 2.7-2.7 1.42 1.42-2.7 2.7z"></path></svg>
+                </button>
+                <input class="player-range volume-range" id="volume-bar" type="range" min="0" max="1" step="0.05" value="1" aria-label="Video volume">
+                <button class="player-button fullscreen-button" id="fullscreen-button" type="button" aria-label="Enter fullscreen">
+                  <svg class="player-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3H4zm10-5h6v6h-2V6h-4V4zM4 15h2v3h3v2H4v-5zm14 3v-3h2v5h-5v-2h3z"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <p class="video-note" id="video-note">A little video, and a lot of love. Happy birthday!</p>
+          <div class="actions">
+            <button class="action-button" id="replay-button" type="button">Replay the surprise</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="signature">Made with love, just for you <span aria-hidden="true">♡</span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
